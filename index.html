@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Guilherme</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@800&family=Manrope:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2efe6;--ink:#14213d;--accent:#2f5bff;--muted:#5b6478;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1424;--ink:#f2efe6;--accent:#7f9bff;--muted:#9aa3b8;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1424;--ink:#f2efe6;--accent:#7f9bff;--muted:#9aa3b8;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font-family:Manrope,system-ui,sans-serif;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:env(safe-area-inset-top,0px) 24px env(safe-area-inset-bottom,0px)}
+h1{font-family:Unbounded,Impact,sans-serif;font-weight:800;font-size:clamp(2.6rem,13vw,9rem);line-height:1;margin:0;letter-spacing:-.03em;overflow-wrap:anywhere}
+p{margin:1.5rem 0 0;font-size:clamp(1rem,3vw,1.4rem);color:var(--muted)}
+.bar{width:72px;height:8px;background:var(--accent);border-radius:8px;margin-top:2rem}
+h1{animation:in .8s ease-out both}
+@keyframes in{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){h1{animation:none}}
+</style>
+</head>
+<body>
+<h1>Guilherme</h1>
+<div class="bar"></div>
+<p>Simples. Direto. Top.</p>
+</body>
+</html>
